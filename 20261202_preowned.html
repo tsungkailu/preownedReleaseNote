@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<title>中古車上版通知 PRE1.151</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap">
+
+  <div class="header">
+    <div class="eyebrow">RELEASE NOTICE</div>
+    <h1>中古車上版通知</h1>
+    <div class="version-line">PRE1.151 &nbsp;|&nbsp; 2026-12-02</div>
+  </div>
+
+  <div class="subbar">本次版本共包含 <b>20</b> 項更新，涵蓋新功能開發、流程自動化及介面修正。</div>
+
+  <div class="content">
+
+    <div class="section-title">新功能</div>
+
+    <div class="card-list">
+      <div class="update-card">
+        <h3>01　CRS地點管理</h3>
+        <p>新增實車調度的地點管理，可查詢地點清單、新增及修改地點，並增加地點成本中心、管理人通知Email等設計。</p>
+        <div class="card-actions">
+          <a class="card-link" href="https://lrental.car-plus.com.tw/crs/vehicleDispatch/location" target="_blank">CRS地點管理</a>
+        </div>
+      </div>
+      <div class="update-card">
+        <h3>02　CRS庫存管理</h3>
+        <p>新增庫存管理，可查詢實車庫存清單並匯出庫存報表。增加出入庫類型「在途」。</p>
+        <div class="card-actions">
+          <a class="card-link" href="https://lrental.car-plus.com.tw/crs/vehicleDispatch/stock" target="_blank">CRS庫存管理</a>
+        </div>
+      </div>
+      <div class="update-card">
+        <h3>03　CRS拖運管理</h3>
+        <p>新增拖運申請管理，可查詢、新增、變更、取消與完成拖運申請，送出指派並自動通知拖運廠商。可匯出拖運清單。</p>
+        <div class="card-actions">
+          <a class="card-link" href="https://lrental.car-plus.com.tw/crs/vehicleDispatch/transport" target="_blank">CRS拖運管理</a>
+        </div>
+      </div>
+      <div class="update-card">
+        <h3>04　CRS盤點管理</h3>
+        <p>新增站點盤點功能，支援發起、完成與取消盤點，並可針對異常盤點記錄，紀錄處理狀態並完成結案處理；實車出入庫自動連動盤點結果。</p>
+        <div class="card-actions">
+          <a class="card-link" href="https://lrental.car-plus.com.tw/crs/vehicleDispatch/take" target="_blank">CRS盤點管理</a>
+        </div>
+      </div>
+      <div class="update-card">
+        <h3>05　CRS車籍明細</h3>
+        <p>可查詢單一車輛的車籍資訊、契約歷程、出入庫歷程，並提供新增／更新出入庫紀錄功能。</p>
+        <div class="card-actions">
+          <a class="card-link" href="https://lrental.car-plus.com.tw/crs/CarStockSetup" target="_blank">CRS車籍明細</a>
+        </div>
+      </div>
+      <div class="update-card">
+        <h3>06　CRS車體等級變更後即時重算內循損益</h3>
+        <p>CRS 車體等級變更時，中古車即時重新計算內循損益，並更新契約車體等級與拍賣殘值，取代原本的每日排程，同日換約情境也能處理。調整內循損益時備註改為保留原內容並續寫，字數上限由 100 字放寬為 400 字。</p>
+        <div class="card-actions">
+          <a class="card-link" href="https://lrental.car-plus.com.tw/estimateResidual/accrued" target="_blank">CRS內循損益</a>
+        </div>
+      </div>
+      <div class="update-card">
+        <h3>07　CRS自建車型廠牌與正式車型不同時，首次投保也允許關聯</h3>
+        <p>移除後端對廠牌不同的阻擋，只要保發中心提供正確代碼，首次投保時即可將自建車型關聯為正式車型，不必事後人工處理。</p>
+        <div class="card-actions">
+          <a class="card-link" href="https://lrental.car-plus.com.tw/businessPurchase/PurchaseApply" target="_blank">CRS採購申請</a>
+        </div>
+      </div>
+      <div class="update-card">
+        <h3>08　出售申請允許調度約</h3>
+        <p>當 CRS 為調度約，且調度用途分配為中古車或調度課時，允許進行出售申請。調度約無法即時轉回中古時，仍可處理出售。</p>
+        <div class="card-actions">
+          <a class="card-link" href="https://auto-cms.car-plus.com.tw/performance/sales" target="_blank">中古業績管理</a>
+        </div>
+      </div>
+      <div class="update-card">
+        <h3>09　中古車上架資料寫入 Meta 廣告清單後寄送通知信</h3>
+        <p>上架資料寫入 Meta 廣告清單後，系統自動寄信，內容依廠牌與車型彙整台數並由多到少排序，讓排程失敗時有警示可循。</p>
+        <div class="card-actions">
+          <a class="card-link purple" href="https://docs.google.com/spreadsheets/d/12HC0ZYuDpCwaVy_1HtHpIf7ZyafAOYZNvldKsgQ8EXU/edit?usp=drive_link" target="_blank">中古上架廣告清單</a>
+        </div>
+      </div>
+      <div class="update-card">
+        <h3>10　新增付款方式「其他」</h3>
+        <p>中古車付款方式新增「其他」，付款狀態新增「人工立帳」，供資訊人員補建支票、本票等特殊支付資料。新增時金額與付款備註必填，立帳與沖帳由人工處理，開立、折讓、作廢發票時系統不自動處理。</p>
+      </div>
+    </div>
+
+    <div class="section-title with-divider">功能修正與優化</div>
+
+    <div class="card-list">
+      <div class="update-card alt">
+        <h3>11　交車後 7 日未回件提醒改為固定日期寄送</h3>
+        <p>提醒信由每日寄送改為每月 1、6、11、16、21、26 日 10:00 寄送，信件末段加註寄送頻率說明，避免業務尚未處理又重複收信。</p>
+      </div>
+      <div class="update-card alt">
+        <h3>12　中古車關鍵字排序放寬字數限制</h3>
+        <p>關鍵字排序的詞長度規則調整為 1 至 20 個字，修正少於 4 個字時排序出現錯誤訊息。</p>
+        <div class="card-actions">
+          <a class="card-link" href="https://auto-cms.car-plus.com.tw/marketing" target="_blank">中古行銷管理</a>
+        </div>
+      </div>
+      <div class="update-card alt">
+        <h3>13　中古車價查詢作業調整「用途」與「狀態」欄位</h3>
+        <p>資訊管理系統的中古車價查詢作業，「用途」改抓調度的「用途分配」，並新增「狀態」欄位顯示調度狀態。</p>
+        <div class="card-actions">
+          <a class="card-link" href="http://ap2.car-plus.com.tw/PortalBusiness/DesktopDefault.aspx?tabid=30&amp;TabIndex=5&amp;Path=CarRental&amp;Name=SalesOrderView" target="_blank">資訊系統車價查詢</a>
+        </div>
+      </div>
+      <div class="update-card alt">
+        <h3>14　修正報表系統中古車價維護儲存失敗</h3>
+        <p>修正報表系統中古車價維護儲存時出現 404 的問題。</p>
+        <div class="card-actions">
+          <a class="card-link" href="http://lsweb2.car-plus.com.tw/PortalCSVS/DesktopDefault.aspx?tabid=45&amp;Path=Car2nd&amp;Name=SalesOrderEdit" target="_blank">報表系統車價維護</a>
+        </div>
+      </div>
+      <div class="update-card alt">
+        <h3>15　修正售價含配件的車輛被排程誤下架</h3>
+        <p>上架條件改為「售價（不含配件）不得高於牌價」，每日同步車籍時，售價含配件而超過牌價的車輛不再被自動下架。</p>
+      </div>
+      <div class="update-card alt">
+        <h3>16　修正 CRS 車輛分派查詢異常</h3>
+        <p>查詢條件包含「無法分派」時，不再把其他分派類型的資料全部過濾掉。</p>
+        <div class="card-actions">
+          <a class="card-link" href="https://lrental.car-plus.com.tw/crs/ReturnCarAssignManager" target="_blank">CRS車輛分派</a>
+        </div>
+      </div>
+      <div class="update-card alt">
+        <h3>17　優惠碼報表改為每月 1 日寄送，並增加筆數統計</h3>
+        <p>優惠碼報表排程改為每月 1 日 08:00 寄送，查詢起日固定為 2026-08-05。信件內文新增各類優惠碼的發送筆數與兌換筆數統計，日後新增優惠碼類型時同步增列。</p>
+      </div>
+      <div class="update-card alt">
+        <h3>18　交車資訊回件上傳規則調整</h3>
+        <p>交車資訊頁的上傳規則與交車後未回件提醒一致：繳銷單改依申請出售發票時牌照是否已繳銷判斷可否上傳；車商法人的客戶車牌與行照欄位提示「車商法人免填」；客戶簽名缺漏時可補上傳，已有檔案可下載與旋轉閱讀但不可刪除。</p>
+      </div>
+      <div class="update-card alt">
+        <h3>19　TaskService 盤點改接 CRS 盤點服務</h3>
+        <p>TaskService 的盤點、掃碼盤點與完成盤點，改為串接 CRS 盤點服務，與實車調度管理的盤點資料一致。</p>
+      </div>
+      <div class="update-card alt">
+        <h3>20　完成出入庫時清除同車進行中的出入庫紀錄</h3>
+        <p>完成出入庫時，系統會一併刪除同一台車正在進行中的出入庫紀錄，避免留下重複的未結案紀錄。</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    CARPLUS PREOWNED Project<br>
+    如有問題請洽詢 REED 6006
+    <div><a class="back-link" href="index.html">← 返回更新歷程目錄</a></div>
+  </div>
+
+</div>
+
+</body>
+</html>
